@@ -1,6 +1,7 @@
 <h1 align="center">Hi, I'm Saad 👋</h1>
 
-<h3 align="center">Full-Stack Software Engineer · Founding Engineer @ ZizkaDB · Building infrastructure for AI agents</h3>
+<h3 align="center">Full-Stack Software Engineer · Founding Engineer @ ZizkaDB · Building Infrastructure for AI Agents</h3>
+<h3 align="center">Open-Source Contributor · Passionate About Building AI Agents and Infrastructure</h3>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ts,py,react,nodejs,aws,docker" height="50" alt="Tech stack icons: TypeScript, Python, React, Node.js, AWS, Docker" />
